@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet/stylesheet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Salsa</title>
+</head>
+<body>
+  
+    <header>
+        <div class="glow-orb glow-red"></div>
+        <div class="logo">Maria Paula Dance</div>
+        
+        <!-- Move the button outside of the <nav> -->
+        <nav>
+            <ul id="menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#Disciplines">Dances</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Pricing">Pricing</a></li>
+                <li><a href="#Gallery">Gallery</a></li>
+                <li><a href="#Events">Events</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <li class="mobile-only">
+                    <button class="join-now" onclick="scrollToContact()">
+                        Join Now
+                    </button>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header-right">
+
+            <div class="lang-dropdown">
+                <button class="lang-toggle" onclick="toggleLangMenu(event)">
+                    EN ▾
+                </button>
+        
+                <div class="lang-menu" id="langMenu">
+                    <button onclick="window.location.href='/Salsa%20website/index.html'">EN</button>
+                    <button onclick="window.location.href='/Salsa%20website/fr/index.html'">FR</button>
+                    <button onclick="window.location.href='esindex.html'">ES</button>
+                </div>
+            </div>
+        
+            <button class="join-now desktop-only" onclick="scrollToContact()">
+                Join Now
+            </button>
+        
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            &#9776;
+        </div>
+        
+    </header>
+    
+    <section class="hero">
+        <!-- This div holds all your text/buttons together -->
+        <div class="glow-orb glow-yellow"></div>
+        <div class="glow-orb glow-purple"></div>
+
+        <div class="hero-content">
+          <h1 class="hero-heading">
+            Move Beyond <span class="highlight-pink">Limits.</span><br>
+            Dance With <span class="highlight-yellow">Passion.</span>
+          </h1>    
+          <p class="hero-subtext">Discover the art of movement at Élan Dance Studio What started a dream now expanded to dancing for over 300 students, 50 proudctions, a
+            team of 15 passionate instructors who have collectively </p>
+        <button class="hero-button" onclick="scrollToDiscplines()">
+            Explore Classes
+        </button>
+        </div>
+    </section>
+
+    <section id="Disciplines" class="Disciplines">
+        <h2 class="section-title">Dances</h2>
+        <div class="glow-orb glow-purple-2"></div>
+        <div class="dances">
+            <div class="dance" onclick="scrollToContact()">
+                <div class="dance-image" style="background-image: url('imag/Cubana.jpg');"></div>
+                    <h3>Salsa Cubana - All Levels</h3>
+                    <div class="info-line">
+                        <div class="info-item">
+                            <span class="dot1"></span>
+                            <span class="text1">Thursday: 19h30 - 21h</span>
+                        </div>
+                    
+                        <div class="info-item">
+                            <span class="dot2"></span>
+                            <span class="text2">Eve Campus</span>
+                        </div>
+                      
+                    
+                    </div>
+            </div>
+
+            <div class="dance" onclick="scrollToContact()">
+                <div class="dance-image" style="background-image: url('imag/Styling.jpg');"></div>
+                <h3>Lady Styling - All Levels</h3>
+                <div class="info-line">
+                <div class="info-item">
+                    <span class="dot1"></span>
+                    <span class="text1">Thursday: 19h30 - 21h</span>
+                </div>
+            
+                <div class="info-item">
+                    <span class="dot2"></span>
+                    <span class="text2">Eve Campus</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="dance" onclick="scrollToContact()">
+                <div class="dance-image" style="background-image: url('imag/Initiation.jpg');"></div>
+                <h3>Salsa Bachata Initiation - All Levels (Free) </h3>
+                <div class="info-line">
+                    <div class="info-item">
+                        <span class="dot1"></span>
+                        <span class="text1">Thursday: 19h30 - 21h</span>
+                    </div>
+                
+                    <div class="info-item">
+                        <span class="dot2"></span>
+                        <span class="text2">Eve Campus</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dance" onclick="scrollToContact()">
+                <div class="dance-image" style="background-image: url('imag/Workshop.jpg');"></div>
+                <h3>Workshops</h3>
+                <div class="info-line">
+                <div class="info-item">
+                    <span class="dot1"></span>
+                    <span class="text1">Under Reservation</span>
+                </div>
+                </div>
+            </div>
+
+            <div class="dance" onclick="scrollToContact()">
+                <div class="dance-image" style="background-image: url('imag/Private.jpg');"></div>
+                <h3>Inidvidual Classes</h3>
+                <div class="info-line">
+                    <div class="info-item">
+                        <span class="dot1"></span>
+                        <span class="text1">Under Reservation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dance" onclick="scrollToContact()">
+                <div class="dance-image" style="background-image: url('imag/Choreo.jpg');"></div>
+                <h3>Choreography Labs</h3>
+                <div class="info-line">
+                    <div class="info-item">
+                        <span class="dot1"></span>
+                        <span class="text1">Under Reservation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="About" class="About">
+        <h2 class="section-title">About The Teacher</h2>
+        <div class="glow-orb glow-red-2"></div>
+        <div class="Sections-about">
+            <div class="Section-about">
+                <img src="imag/SalsaProf.jpg" alt="New York">
+                    <h3>Maria Paula</h3>
+                    <h4>Founder and Teacher</h4>
+                    <h5>World Champion</h5>
+            </div>
+
+            <div class="Section-about">
+                <h3>A Journey of
+                <span class="highlight-pink">Movement & Growth</span></h3>
+                <p class="para1">
+                    What started as a dream in a small rented space has blossomed into a thriving
+                    community of over 500 dancers. Our founder, Maya Richards, envisioned a space
+                    where people of all ages and backgrounds could discover the transformative power
+                    of dance.
+                </p>
+            
+                <p class="para2">
+                    Today, we're proud to offer world-class instruction in over 10 dance styles, with a
+                    team of 15 passionate instructors who have collectively won over 200 national and
+                    international awards.
+                </p>
+            
+                <p class="para3">
+                    Today, we're proud to offer world-class instruction in over 10 dance styles, with a
+                    team of 15 passionate instructors who have collectively won over 200 national and
+                    international awards.
+                </p>
+                </div>
+            </div>
+    </section>
+
+    <section id="Pricing" class="Pricing">
+        <h2 class="section-title">Pricing</h2>
+        <div class="glow-orb glow-yellow-2"></div>
+        <div class="glow-orb glow-green"></div>
+        <div class="Prices">
+            <div class="card" onclick="scrollToContact()">
+                <h2>Class</h2>
+                <div class="price"><span class="highlight-green">8€ </span><small>/ class</small></div>
+                <p>Perfect for trying out</p>
+                <ul>
+                  <li><span class="highlight-green">✓ </span>Come anytime</li>
+                  <li><span class="highlight-green">✓ </span>Access all styles</li>
+                </ul>
+                <button class="btn btn-standard" onclick="scrollToContact()">Get Started</button>
+              </div>
+            
+              <!-- Card 2 (Most Popular) -->
+              <div class="card" onclick="scrollToContact()">
+                <h2>1 Month</h2>
+                <div class="price"><span class="highlight-pink">30€ </span><small>/ month</small></div>
+                <p>Most popular choice</p>
+                <ul>
+                  <li><span class="highlight-pink">✓ </span>Everything in Monthly</li>
+                  <li><span class="highlight-pink">✓ </span> 2 private lessons</li>
+                </ul>
+                <button class="btn btn-standard" onclick="scrollToContact()">Get Started</button>
+              </div>
+            
+              <!-- Card 3 -->
+              <div class="card" onclick="scrollToContact()">
+                <h2>3 Months</h2>
+                <div class="price"><span class="highlight-yellow">70€ </span><small>/ 3 months</small></div>
+                <p>Best value for dancers</p>
+                <ul>
+                  <li><span class="highlight-yellow">✓ </span>Everything in Quarterly</li>
+                  <li><span class="highlight-yellow">✓ </span>6 private lessons</li>
+                </ul>
+                <button class="btn btn-standard" onclick="scrollToContact()">Get Started</button>
+              </div>
+            </div>
+            
+            <div class="footer-banner">
+              Not sure yet? <span class="highlight-pink" onclick="scrollToContact()">Try a free trial class</span> — no commitment required!
+            </div>
+            </div>
+    </section>
+
+    <section id="Gallery" class="Gallery">
+
+        <h2 class="section-title">Gallery</h2>
+      
+        <div class="Video_Section">
+
+            <div class="video-grid">
+        
+                <video controls class="featured-video" poster="imag/Cubana.jpg">
+                    <source src="videos/latest.mp4" type="video/mp4">
+                </video>
+        
+                <video controls class="featured-video" poster="imag/Cubana.jpg">
+                    <source src="videos/latest2.mp4" type="video/mp4">
+                </video>
+        
+                <video controls class="featured-video" poster="imag/Cubana.jpg">
+                    <source src="videos/latest3.mp4" type="video/mp4">
+                </video>
+        
+            </div>
+        
+            <a class="instagram-btn"
+               href="https://www.instagram.com/mapau_156/"
+               target="_blank"
+               rel="noopener">
+                View all videos on Instagram
+            </a>
+        
+        </div>
+</section>
+
+    <section id="Events">
+        <h2 class="section-title">Events</h2>
+    
+        <iframe
+            src="https://calendar.google.com/calendar/embed?src=a03abbc3e31e30002ffda0d0708ce01f0bbe9d24fc48ba14f1e4b60a24bd9863%40group.calendar.google.com&ctz=Europe%2FParis"
+            style="border: 0"
+            width="100%"
+            height="600"
+            frameborder="0"
+            scrolling="no">
+        </iframe>
+    </section>
+
+    <section id="Contact" class="Contact">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="glow-orb glow-pink-2"></div>
+        <div class="glow-orb glow-green-2"></div>
+        <h4>Contact us to reserve a class or if you have any questions</h3>
+        <div class="Contacts">
+            <div class="info">
+                <div class="icon-phone">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                    <h3>Phone</h3>
+                    <div class="info-line">
+                        +33 858 999 5209
+                    </div>
+            </div>
+
+            <div class="info">
+                <div class="icon-mail">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                <h3>Email</h3>
+                <div class="info-line">
+                    abehar10@gmail.com
+                </div>
+            </div>
+
+            <div class="info">
+                <div class="icon-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                  </div>
+                <h3>WhatsApp</h3>
+                <div class="info-line">
+                    +1 858 999 5209
+                </div>
+            </div>
+
+
+            <div class="info">
+                <div class="icon-container">
+                    <i class="fa-brands fa-instagram"></i>
+                  </div>
+                <h3>Insta</h3>
+                <div class="info-line">
+                    @MariaPau
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Paula Dance. All rights reserved. | Made for dancers </p>
+      </footer>
+
+    <script src="script/script.js"></script>
+</body>
+</html>

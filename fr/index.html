@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../stylesheet/stylesheet.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="alternate" hreflang="en" href="/Salsa%20website/index.html">
+    <link rel="alternate" hreflang="fr" href="/Salsa%20website/fr/index.html">
+    <link rel="alternate" hreflang="es" href="/es/index.html">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <title>Maria Paula Dance - FR</title>
+</head>
+
+<body>
+
+<header>
+    <div class="glow-orb glow-red"></div>
+
+    <div class="logo">Maria Paula Dance</div>
+
+    <nav>
+        <ul id="menu">
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#Disciplines">Danses</a></li>
+            <li><a href="#About">À propos</a></li>
+            <li><a href="#Pricing">Tarifs</a></li>
+            <li><a href="#Gallery">Galerie</a></li>
+            <li><a href="#Events">Événements</a></li>
+            <li><a href="#Contact">Contact</a></li>
+
+            <li class="mobile-only">
+                <button class="join-now" onclick="scrollToContact()">
+                    Rejoindre
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="header-right">
+
+        <div class="lang-dropdown">
+            <button class="lang-toggle" onclick="toggleLangMenu(event)">
+                FR ▾
+            </button>
+
+            <div class="lang-menu" id="langMenu">
+                <button onclick="window.location.href='/Salsa%20website/index.html'">EN</button>
+                <button onclick="window.location.href='/Salsa%20website/fr/index.html'">FR</button>
+                <button onclick="window.location.href='/es/index.html'">ES</button>
+            </div>
+        </div>
+
+        <button class="join-now desktop-only" onclick="scrollToContact()">
+            Rejoindre
+        </button>
+
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        &#9776;
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="glow-orb glow-yellow"></div>
+    <div class="glow-orb glow-purple"></div>
+
+    <div class="hero-content">
+
+        <h1 class="hero-heading">
+            Dépasse tes <span class="highlight-pink">limites.</span><br>
+            Danse avec <span class="highlight-yellow">passion.</span>
+        </h1>
+
+        <p class="hero-subtext">
+            Découvrez l’art du mouvement dans notre studio. Plus de 300 élèves, 50 productions et une équipe de professeurs passionnés.
+        </p>
+
+        <button class="hero-button" onclick="scrollToDiscplines()">
+            Découvrir les cours
+        </button>
+
+    </div>
+</section>
+
+<!-- DISCIPLINES -->
+<section id="Disciplines" class="Disciplines">
+
+    <h2 class="section-title">Danses</h2>
+
+    <div class="glow-orb glow-purple-2"></div>
+
+    <div class="dances">
+
+        <div class="dance" onclick="scrollToContact()">
+            <div class="dance-image" style="background-image: url('../imag/Cubana.jpg');"></div>
+            <h3>Salsa Cubaine - Tous niveaux</h3>
+            <div class="info-line">
+                <span class="text1">Jeudi : 19h30 - 21h</span>
+                <span class="text2">Eve Campus</span>
+            </div>
+        </div>
+
+        <div class="dance" onclick="scrollToContact()">
+            <div class="dance-image" style="background-image: url('../imag/Styling.jpg');"></div>
+            <h3>Lady Styling - Tous niveaux</h3>
+            <div class="info-line">
+                <span class="text1">Mardi : 20h - 21h</span>
+                <span class="text2">Loco Mosquito</span>
+            </div>
+        </div>
+
+        <div class="dance" onclick="scrollToContact()">
+            <div class="dance-image" style="background-image: url('../imag/Initiation.jpg');"></div>
+            <h3>Initiation Salsa Bachata (Gratuit)</h3>
+            <div class="info-line">
+                <span class="text1">Vendredi : 21h30 - 22h30</span>
+                <span class="text2">Place Victor Hugo</span>
+            </div>
+        </div>
+
+        <div class="dance" onclick="scrollToContact()">
+            <div class="dance-image" style="background-image: url('../imag/Workshop.jpg');"></div>
+            <h3>Workshops</h3>
+            <div class="info-line">
+                <span class="text1">Sur réservation</span>
+            </div>
+        </div>
+
+        <div class="dance" onclick="scrollToContact()">
+            <div class="dance-image" style="background-image: url('../imag/Private.jpg');"></div>
+            <h3>Cours individuels</h3>
+            <div class="info-line">
+                <span class="text1">Sur réservation</span>
+            </div>
+        </div>
+
+        <div class="dance" onclick="scrollToContact()">
+            <div class="dance-image" style="background-image: url('../imag/Choreo.jpg');"></div>
+            <h3>Chorégraphies</h3>
+            <div class="info-line">
+                <span class="text1">Sur réservation</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="About" class="About">
+
+    <h2 class="section-title">À propos de la professeure</h2>
+
+    <div class="glow-orb glow-red-2"></div>
+
+    <div class="Sections-about">
+
+        <div class="Section-about">
+            <img src="../imag/SalsaProf.jpg">
+            <h3>Maria Paula</h3>
+            <h4>Fondatrice et professeure</h4>
+            <h5>Championne du monde</h5>
+        </div>
+
+        <div class="Section-about">
+
+            <h3>
+                Un voyage de <span class="highlight-pink">mouvement et de croissance</span>
+            </h3>
+
+            <p>
+                Ce qui a commencé comme un rêve est devenu une communauté florissante de danse.
+            </p>
+
+            <p>
+                Nous proposons des cours de danse de niveau international.
+            </p>
+
+            <p>
+                Notre équipe a formé des centaines d’élèves dans le monde entier.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- PRICING -->
+<section id="Pricing" class="Pricing">
+
+    <h2 class="section-title">Tarifs</h2>
+
+    <div class="glow-orb glow-yellow-2"></div>
+    <div class="glow-orb glow-green"></div>
+
+    <div class="Prices">
+
+        <div class="card">
+            <h2>Cours</h2>
+            <div class="price">8€ / cours</div>
+            <p>Parfait pour essayer</p>
+        </div>
+
+        <div class="card">
+            <h2>1 mois</h2>
+            <div class="price">30€ / mois</div>
+            <p>Le plus populaire</p>
+        </div>
+
+        <div class="card">
+            <h2>3 mois</h2>
+            <div class="price">70€ / 3 mois</div>
+            <p>Meilleur rapport qualité/prix</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+<section id="Gallery" class="Gallery">
+
+    <h2 class="section-title">Galerie</h2>
+
+    <div class="Video_Section">
+
+        <div class="video-grid">
+
+            <video controls class="featured-video">
+                <source src="../videos/latest.mp4">
+            </video>
+
+            <video controls class="featured-video">
+                <source src="../videos/latest2.mp4">
+            </video>
+
+            <video controls class="featured-video">
+                <source src="../videos/latest3.mp4">
+            </video>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EVENTS -->
+<section id="Events">
+
+    <h2 class="section-title">Événements</h2>
+
+    <iframe
+        src="https://calendar.google.com/calendar/embed?src=a03abbc3e31e30002ffda0d0708ce01f0bbe9d24fc48ba14f1e4b60a24bd9863%40group.calendar.google.com&ctz=Europe%2FParis"
+        width="100%"
+        height="600">
+    </iframe>
+
+</section>
+
+<!-- CONTACT -->
+<section id="Contact" class="Contact">
+
+    <h2 class="section-title">Contact</h2>
+
+    <h4>Contactez-nous pour réserver un cours ou poser vos questions</h4>
+
+</section>
+
+<footer class="site-footer">
+    <p>© 2026 Paula Dance. Tous droits réservés.</p>
+</footer>
+
+<script src="../script/script.js"></script>
+
+</body>
+</html>
